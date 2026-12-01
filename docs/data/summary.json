@@ -1,53 +1,35 @@
 {
- "updated_at": "2026-11-27T21:46:13Z",
+ "updated_at": "2026-12-01T03:26:07Z",
  "started_at": "2026-10-26T19:55:00Z",
- "last_bar": "2026-11-27T17:45:00Z",
+ "last_bar": "2026-11-30T20:55:00Z",
  "starting_cash": 10000.0,
- "equity": 9055.85,
- "cash": 858.06,
- "return_pct": -9.441,
- "trade_count": 248,
- "fees_paid": 248.0,
- "costs_paid": 420.41,
+ "equity": 9223.24,
+ "cash": 4993.68,
+ "return_pct": -7.768,
+ "trade_count": 253,
+ "fees_paid": 253.0,
+ "costs_paid": 428.98,
  "benchmark": "SPY",
- "bench_equity": 9486.36,
- "vs_bench": -430.51,
+ "bench_equity": 9566.86,
+ "vs_bench": -343.62,
  "positions": [
   {
    "symbol": "AMZN",
    "qty": 5,
-   "price": 254.76,
-   "value": 1273.8
+   "price": 258.3,
+   "value": 1291.5
   },
   {
    "symbol": "GOOGL",
    "qty": 5,
-   "price": 273.33,
-   "value": 1366.65
-  },
-  {
-   "symbol": "MSFT",
-   "qty": 3,
-   "price": 491.26,
-   "value": 1473.78
-  },
-  {
-   "symbol": "NVDA",
-   "qty": 9,
-   "price": 148.84,
-   "value": 1339.56
-  },
-  {
-   "symbol": "QQQ",
-   "qty": 2,
-   "price": 646.08,
-   "value": 1292.16
+   "price": 294.78,
+   "value": 1473.9
   },
   {
    "symbol": "SPY",
    "qty": 2,
-   "price": 725.92,
-   "value": 1451.84
+   "price": 732.08,
+   "value": 1464.16
   }
  ],
  "pending": [],
