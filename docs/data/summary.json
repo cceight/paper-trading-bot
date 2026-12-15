@@ -1,29 +1,23 @@
 {
- "updated_at": "2026-12-12T06:18:05Z",
+ "updated_at": "2026-12-15T10:28:57Z",
  "started_at": "2026-10-26T19:55:00Z",
- "last_bar": "2026-12-11T20:55:00Z",
+ "last_bar": "2026-12-14T20:55:00Z",
  "starting_cash": 10000.0,
- "equity": 8796.55,
- "cash": 6051.03,
- "return_pct": -12.035,
- "trade_count": 344,
- "fees_paid": 344.0,
- "costs_paid": 581.74,
+ "equity": 8728.22,
+ "cash": 7461.92,
+ "return_pct": -12.718,
+ "trade_count": 357,
+ "fees_paid": 357.0,
+ "costs_paid": 603.52,
  "benchmark": "SPY",
- "bench_equity": 9217.81,
- "vs_bench": -421.26,
+ "bench_equity": 9113.53,
+ "vs_bench": -385.31,
  "positions": [
   {
-   "symbol": "GOOGL",
+   "symbol": "AMZN",
    "qty": 5,
-   "price": 268.78,
-   "value": 1343.9
-  },
-  {
-   "symbol": "NVDA",
-   "qty": 11,
-   "price": 127.42,
-   "value": 1401.62
+   "price": 253.26,
+   "value": 1266.3
   }
  ],
  "pending": [],
