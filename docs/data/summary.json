@@ -1,23 +1,23 @@
 {
- "updated_at": "2026-12-15T10:28:57Z",
+ "updated_at": "2026-12-16T06:16:18Z",
  "started_at": "2026-10-26T19:55:00Z",
- "last_bar": "2026-12-14T20:55:00Z",
+ "last_bar": "2026-12-15T20:55:00Z",
  "starting_cash": 10000.0,
- "equity": 8728.22,
- "cash": 7461.92,
- "return_pct": -12.718,
- "trade_count": 357,
- "fees_paid": 357.0,
- "costs_paid": 603.52,
+ "equity": 8695.22,
+ "cash": 7428.29,
+ "return_pct": -13.048,
+ "trade_count": 365,
+ "fees_paid": 365.0,
+ "costs_paid": 616.74,
  "benchmark": "SPY",
- "bench_equity": 9113.53,
- "vs_bench": -385.31,
+ "bench_equity": 8997.75,
+ "vs_bench": -302.53,
  "positions": [
   {
-   "symbol": "AMZN",
-   "qty": 5,
-   "price": 253.26,
-   "value": 1266.3
+   "symbol": "MSFT",
+   "qty": 3,
+   "price": 422.31,
+   "value": 1266.93
   }
  ],
  "pending": [],
