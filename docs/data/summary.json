@@ -1,19 +1,33 @@
 {
- "updated_at": "2026-12-30T19:59:49Z",
+ "updated_at": "2026-12-31T00:56:39Z",
  "started_at": "2026-10-26T19:55:00Z",
- "last_bar": "2026-12-30T19:50:00Z",
+ "last_bar": "2026-12-30T20:55:00Z",
  "starting_cash": 10000.0,
- "equity": 9108.66,
- "cash": 9108.66,
- "return_pct": -8.913,
- "trade_count": 458,
- "fees_paid": 458.0,
- "costs_paid": 774.13,
+ "equity": 9105.46,
+ "cash": 7696.36,
+ "return_pct": -8.945,
+ "trade_count": 459,
+ "fees_paid": 459.0,
+ "costs_paid": 775.84,
  "benchmark": "SPY",
- "bench_equity": 9518.9,
- "vs_bench": -410.24,
- "positions": [],
- "pending": [],
+ "bench_equity": 9534.19,
+ "vs_bench": -428.73,
+ "positions": [
+  {
+   "symbol": "GOOGL",
+   "qty": 5,
+   "price": 281.82,
+   "value": 1409.1
+  }
+ ],
+ "pending": [
+  {
+   "symbol": "MSFT",
+   "side": "BUY",
+   "qty": 3,
+   "decided_at": "2026-12-30T20:55:00Z"
+  }
+ ],
  "symbols": [
   "SPY",
   "QQQ",
